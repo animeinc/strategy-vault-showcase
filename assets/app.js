@@ -191,7 +191,7 @@
         tier: "REFUSE TO GUESS (Insufficient Evidence)",
         tierClass: "pill-lose",
         hts: "BLOCKED — No HTS Assigned",
-        basis: "GRI 1 & CBP Reasonable Care Standard (19 U.S.C. § 1484): Catalogue entry lacks material composition, item breakdown, and component values.",
+        basis: "GRI 1 & CBP Reasonable Care Standard (19 U.S.C. § 1484): Catalog entry lacks material composition, item breakdown, and component values.",
         duty: "N/A — Refuses to hallucinate a customs code when product attributes are missing.",
         landed: "Action: Flagged missing fields [material_composition, item_breakdown] required before customs filing."
       }

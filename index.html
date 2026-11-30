@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Jiarong Li — Builder Portfolio & Multi-Agent Quantitative Research Vault</title>
-  <meta name="description" content="Independent builder exploring AI agent workflows, rule-based U.S. equity strategy research, and applied fintech tools (TariffDesk)." />
+  <title>Jiarong Li — Multi-Agent AI Governance &amp; Quantitative Research Portfolio</title>
+  <meta name="description" content="First-year B.Eng. student at Tsinghua University exploring multi-agent AI governance, empirical quantitative research, and verification-first software engineering." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -25,29 +25,34 @@
       <a href="#top" class="brand">
         <span class="brand-dot"></span>
         <span>Jiarong Li</span>
-        <span class="brand-tag" data-lang="en">Builder Portfolio</span>
-        <span class="brand-tag" data-lang="zh">个人作品集</span>
+        <span class="brand-tag" data-lang="en">Portfolio</span>
+        <span class="brand-tag" data-lang="zh">作品集</span>
       </a>
       <nav class="nav-links" aria-label="Section Navigation">
         <a href="#portfolio">
+          <span class="nav-num">00</span>
+          <span data-lang="en">Overview</span>
+          <span data-lang="zh">概览</span>
+        </a>
+        <a href="#platform">
           <span class="nav-num">01</span>
-          <span data-lang="en">Portfolio &amp; Origin</span>
-          <span data-lang="zh">概览与起因</span>
+          <span data-lang="en">Research Platform</span>
+          <span data-lang="zh">多智能体研究平台</span>
         </a>
-        <a href="#architecture">
+        <a href="#llm-leakage">
           <span class="nav-num">02</span>
-          <span data-lang="en">System Architecture</span>
-          <span data-lang="zh">架构演进</span>
+          <span data-lang="en">LLM Leakage Study</span>
+          <span data-lang="zh">LLM 记忆泄漏</span>
         </a>
-        <a href="#under-the-hood">
+        <a href="#worldquant">
           <span class="nav-num">03</span>
-          <span data-lang="en">Under the Hood</span>
-          <span data-lang="zh">工程切片</span>
+          <span data-lang="en">WorldQuant BRAIN</span>
+          <span data-lang="zh">WorldQuant BRAIN</span>
         </a>
-        <a href="#overfitting-puzzle">
-          <span class="nav-num">04</span>
-          <span data-lang="en">Backtests &amp; Overfitting</span>
-          <span data-lang="zh">回测与防过拟合</span>
+        <a href="#more-projects">
+          <span class="nav-num">04–05</span>
+          <span data-lang="en">SHEIN · TariffDesk</span>
+          <span data-lang="zh">SHEIN · TariffDesk</span>
         </a>
       </nav>
       <div class="top-actions">
@@ -59,183 +64,270 @@
 
   <main id="top" class="container">
 
-    <!-- MODULE 1: HEADER & MINI-PORTFOLIO OVERVIEW -->
+    <!-- MODULE 0: HERO, KPI BAR & PROJECT INDEX -->
     <section id="portfolio" aria-labelledby="portfolio-heading">
       <div class="hero-card">
         <div class="hero-top">
-          <div>
+          <div class="hero-text">
             <h1 id="portfolio-heading" class="builder-name">
               <span data-lang="en">Jiarong Li</span>
               <span data-lang="zh">李佳嵘 (Jiarong Li)</span>
             </h1>
             <p class="builder-role" data-lang="en">
-              Independent builder exploring AI agent workflows, quantitative market research, and applied fintech tools.
+              First-year B.Eng. student at Tsinghua University exploring multi-agent AI governance, empirical quantitative research, and verification-first software engineering.
             </p>
             <p class="builder-role" data-lang="zh">
-              独立开发者（Builder），专注于 AI 多智能体工作流、量化市场策略研究与应用型金融科技工具。
+              清华大学工科本科一年级学生，关注多智能体 AI 治理、实证量化研究与“验证优先”的软件工程。
             </p>
             <div class="builder-meta">
-              <span class="meta-pill" data-lang="en">B.Eng. in Electronic Engineering (Year 1) · Tsinghua University</span>
-              <span class="meta-pill" data-lang="zh">清华大学 · 电子工程系本科一年级</span>
-              <span class="meta-pill" data-lang="en">Focus: Multi-Agent Systems · Rule-Based Backtesting · Applied Fintech</span>
-              <span class="meta-pill" data-lang="zh">方向：多智能体编排 · 规则化量化回测 · 跨境关税合规工具</span>
+              <span class="meta-pill" data-lang="en">B.Eng. (Year 1) · Tsinghua University</span>
+              <span class="meta-pill" data-lang="zh">清华大学 · 工科本科一年级</span>
+              <span class="meta-pill" data-lang="en">Author ≠ verifier · controlled experiments · independent re-computation</span>
+              <span class="meta-pill" data-lang="zh">作者≠验收者 · 对照实验 · 独立复算</span>
             </div>
           </div>
 
           <div class="status-banner" role="note" data-lang="en">
-            <strong>Honest Builder Status: Work in Progress / Testing</strong>
-            No cherry-picked equity curves or claims of "beating the market." This page documents how I re-architected a multi-agent research workflow and how it tests rule-based U.S. stock strategies against overfitting.
+            <strong>Honest scope</strong>
+            No claim of beating the market. Backtests are labeled as backtests, WorldQuant figures are in-sample, and live trading is frozen by rule until April 2027. Negative results are reported alongside positive ones.
           </div>
           <div class="status-banner" role="note" data-lang="zh">
-            <strong>诚实进展说明：Work in Progress / 持续测试中</strong>
-            不包装虚假收益曲线，也不声称“已稳定跑赢市场”。本页真实记录我如何重构多智能体研究工作流，并在不同历史窗口冲突中检验美股日频规则、对抗过拟合。
+            <strong>诚实边界</strong>
+            不声称跑赢市场。回测只标作回测，WorldQuant 指标均为样本内（in-sample），实盘按规则冻结至 2027 年 4 月。负结论与正结论同样如实报告。
           </div>
         </div>
 
-        <!-- Two Independent Projects Portfolio Grid -->
-        <div class="portfolio-grid">
-
-          <!-- Project 01: Strategy-Vault (Primary Deep Dive) -->
-          <article class="proj-card featured">
-            <div>
-              <div class="proj-head">
-                <span class="proj-badge badge-active" data-lang="en">Featured Deep Dive (Sections 02–04 Below)</span>
-                <span class="proj-badge badge-active" data-lang="zh">本页深度展示项目（见下方 02–04 节）</span>
-                <span class="proj-badge badge-wip" data-lang="en">Status: In Testing</span>
-                <span class="proj-badge badge-wip" data-lang="zh">状态：历史回测检验中</span>
-              </div>
-              <h2 class="proj-title" data-lang="en">01 / AI-Assisted U.S. Equity Strategy Research (<code>strategy-vault</code>)</h2>
-              <h2 class="proj-title" data-lang="zh">01 / AI 多智能体美股量化策略研究系统 (<code>strategy-vault</code>)</h2>
-              <div class="proj-period" data-lang="en">Independent Project · Sep 2026 – Present · 50 hrs/wk</div>
-              <div class="proj-period" data-lang="zh">独立项目 · 2026 年 9 月至今 · 50 小时/周</div>
-
-              <ul class="proj-list" data-lang="en">
-                <li><strong>Origin:</strong> Started trading U.S. stocks in early 2026 and realized my biggest losses came from emotional, momentum-chasing decisions (buying into rallies, panic-selling dips). Replaced discretionary judgment with a <strong>rule-based daily trading strategy</strong>.</li>
-                <li><strong>Engineering Refactor:</strong> Rebuilt an early multi-agent loop into a <strong>1 Leader + Parallel Workers</strong> architecture with explicit <strong>error tolerances</strong> for every check and <strong>short summary handoffs</strong>—cutting the per-turn context payload by <strong>~73%</strong> (character proxy; true token count not measured).</li>
-                <li><strong>Current Focus:</strong> Running historical backtests across U.S. market regimes (1927–2026) and resolving cross-window conflicts to separate real statistical signal from overfitting and noise.</li>
-              </ul>
-
-              <ul class="proj-list" data-lang="zh">
-                <li><strong>起因：</strong> 2026 年初开始交易美股，发现最大的亏损来自情绪化交易（追涨杀跌）。为将情绪踢出决策闭环，决定用 AI Agents 研究并回测<strong>基于规则的美股日频交易策略</strong>。</li>
-                <li><strong>工程重构：</strong> 将早期因微小舍入误差陷入无限重跑死循环的多 Agent 流程，重构为 <strong>1 Leader + 并行 Workers 架构</strong>，设定<strong>明确误差容忍度</strong>并改为<strong>结构化短摘要交接</strong>，使单轮读入上下文字符代理下降约 <strong>73%</strong>（真实 Token 未实测）。</li>
-                <li><strong>当前进展：</strong> 正处于 Testing 阶段，在 1927–2026 美股长历史数据上持续回测，解决不同时间窗口或不同 Agent 结果冲突时的<strong>真实统计信号与过拟合/噪音分离</strong>问题。</li>
-              </ul>
-            </div>
-            <div style="display:flex;gap:10px;flex-wrap:wrap;padding-top:8px;border-top:1px solid var(--line)">
-              <a href="#architecture" class="mini-btn active" style="text-decoration:none">
-                <span data-lang="en">View Architecture Refactor ↓</span>
-                <span data-lang="zh">查看架构演进 ↓</span>
-              </a>
-              <a href="#under-the-hood" class="mini-btn" style="text-decoration:none">
-                <span data-lang="en">Inspect Real Artifacts ↓</span>
-                <span data-lang="zh">查看工程切片 ↓</span>
-              </a>
-              <a href="#overfitting-puzzle" class="mini-btn" style="text-decoration:none">
-                <span data-lang="en">Explore Trial Ledger ↓</span>
-                <span data-lang="zh">探索回测台账 ↓</span>
-              </a>
-              <a href="https://github.com/animeinc/strategy-vault-showcase" target="_blank" rel="noopener noreferrer" class="mini-btn" style="text-decoration:none">
-                <span data-lang="en">GitHub Repo ↗</span>
-                <span data-lang="zh">GitHub 仓库 ↗</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Project 02: TariffDesk (Shopify App) -->
-          <article class="proj-card">
-            <div>
-              <div class="proj-head">
-                <span class="proj-badge badge-active" data-lang="en">Project 02 · Applied E-Commerce Fintech</span>
-                <span class="proj-badge badge-active" data-lang="zh">项目 02 · 跨境电商合规与关税工具</span>
-                <span class="proj-badge badge-wip" data-lang="en">Status: In Testing</span>
-                <span class="proj-badge badge-wip" data-lang="zh">状态：测试中</span>
-              </div>
-              <h2 class="proj-title" data-lang="en">02 / TariffDesk — Shopify HS/HTS &amp; Landed-Cost Engine</h2>
-              <h2 class="proj-title" data-lang="zh">02 / TariffDesk — Shopify 海关编码分类与到岸成本引擎</h2>
-              <div class="proj-period" data-lang="en">Independent Project · Sep 2026 – Present · Built with AI Coding Agents</div>
-              <div class="proj-period" data-lang="zh">独立项目 · 2026 年 9 月至今 · 使用 AI Coding Agents 构建</div>
-
-              <p style="font-size:13.5px;color:var(--fg-secondary);margin:0 0 10px" data-lang="en">
-                Assigns <strong>HS/HTS customs codes</strong> to every product in a cross-border Shopify merchant's catalogue, cites the legal basis (GRI &amp; Chapter Notes), and calculates <strong>Section 301 tariffs &amp; total landed cost</strong>. Instead of blind LLM guessing, every classification is gated by a three-tier confidence protocol:
-              </p>
-              <p style="font-size:13.5px;color:var(--fg-secondary);margin:0 0 10px" data-lang="zh">
-                为跨境 Shopify 卖家的全部商品分配 <strong>HS/HTS 海关编码</strong>、引用归类总规则（GRI）与章注法律依据，并自动测算 <strong>301 关税与到岸总成本（Landed Cost）</strong>。拒绝大模型盲猜，每条分类均受三档置信度门禁控制：
-              </p>
-
-              <div class="tier-grid">
-                <div class="tier-item tier-auto">
-                  <b data-lang="en">1. Auto-Apply</b>
-                  <b data-lang="zh">1. 自动应用 (Auto-Apply)</b>
-                  <span data-lang="en">High confidence; unambiguous material &amp; GRI legal match.</span>
-                  <span data-lang="zh">高置信度；材质与功能完全匹配税则号列与 GRI 依据。</span>
-                </div>
-                <div class="tier-item tier-review">
-                  <b data-lang="en">2. Flag for Review</b>
-                  <b data-lang="zh">2. 人工复核 (Flag Review)</b>
-                  <span data-lang="en">Composite/dual-use ambiguity; surfaces duty spread for human review.</span>
-                  <span data-lang="zh">复合材质或多功能存在税率分歧；展示候选税号与关税差额供卖家确认。</span>
-                </div>
-                <div class="tier-item tier-refuse">
-                  <b data-lang="en">3. Refuse to Guess</b>
-                  <b data-lang="zh">3. 拒绝盲猜 (Refuse)</b>
-                  <span data-lang="en">Missing material/spec evidence; halts rather than hallucinating a code.</span>
-                  <span data-lang="zh">商品缺少成分或规格证据；直接拦截并提示补全，绝不编造违规税号。</span>
-                </div>
-              </div>
-
-              <!-- Interactive TariffDesk Mini-Preview -->
-              <div class="tariff-demo-box">
-                <div style="font-family:var(--f-mono);font-size:11px;color:var(--muted);margin-bottom:6px">
-                  <span data-lang="en">INTERACTIVE PREVIEW — Click a confidence tier to inspect sample engine output:</span>
-                  <span data-lang="zh">交互预览 —— 点击下方三档置信度按钮查看引擎真实输出样例：</span>
-                </div>
-                <div class="tariff-demo-controls">
-                  <button type="button" class="mini-btn active" data-tariff-sample="auto">
-                    <span data-lang="en">Tier 1: Auto-Apply</span>
-                    <span data-lang="zh">第一档：自动应用</span>
-                  </button>
-                  <button type="button" class="mini-btn" data-tariff-sample="review">
-                    <span data-lang="en">Tier 2: Flag for Review</span>
-                    <span data-lang="zh">第二档：人工复核</span>
-                  </button>
-                  <button type="button" class="mini-btn" data-tariff-sample="refuse">
-                    <span data-lang="en">Tier 3: Refuse to Guess</span>
-                    <span data-lang="zh">第三档：拒绝盲猜</span>
-                  </button>
-                </div>
-                <div id="tariff-demo-output" class="tariff-output"></div>
-              </div>
-            </div>
-          </article>
-
+        <!-- KPI Bar: verifiable headline numbers -->
+        <div class="kpi-bar" role="list" aria-label="Key verifiable metrics">
+          <a class="kpi-tile" href="#platform" role="listitem">
+            <div class="kpi-tile-val">~1,000 / 846 / 255</div>
+            <div class="kpi-tile-label" data-lang="en">task cards / independent verifications / GCE 24/7 batches</div>
+            <div class="kpi-tile-label" data-lang="zh">任务卡 / 独立复算验收 / GCE 24/7 研究批次</div>
+            <div class="kpi-tile-src" data-lang="en">Project 01 · multi-agent platform</div>
+            <div class="kpi-tile-src" data-lang="zh">项目 01 · 多智能体平台</div>
+          </a>
+          <a class="kpi-tile" href="#worldquant" role="listitem">
+            <div class="kpi-tile-val">66 ACTIVE</div>
+            <div class="kpi-tile-label" data-lang="en">alphas on WorldQuant BRAIN (in-sample median Sharpe 1.94, max 3.06)</div>
+            <div class="kpi-tile-label" data-lang="zh">WorldQuant BRAIN 上 ACTIVE 状态 alpha（样本内 Sharpe 中位数 1.94，最高 3.06）</div>
+            <div class="kpi-tile-src" data-lang="en">Project 03 · in-sample metrics</div>
+            <div class="kpi-tile-src" data-lang="zh">项目 03 · 样本内指标</div>
+          </a>
+          <a class="kpi-tile" href="#llm-leakage" role="listitem">
+            <div class="kpi-tile-val">78% → 15%</div>
+            <div class="kpi-tile-label" data-lang="en">LLM memory-leakage probing accuracy under anonymization + synthetic control</div>
+            <div class="kpi-tile-label" data-lang="zh">强匿名化＋合成市场对照后，LLM 记忆泄漏探针准确率</div>
+            <div class="kpi-tile-src" data-lang="en">Project 02 · empirical study</div>
+            <div class="kpi-tile-src" data-lang="zh">项目 02 · 实证研究</div>
+          </a>
+          <a class="kpi-tile" href="#shein" role="listitem">
+            <div class="kpi-tile-val">681,664</div>
+            <div class="kpi-tile-label" data-lang="en">monthly trips optimized (all 9 tiers passed official validator, up to 17.7% savings)</div>
+            <div class="kpi-tile-label" data-lang="zh">月度车次完成优化（9 档分配全部通过官方校验器，最高节降 17.7%）</div>
+            <div class="kpi-tile-src" data-lang="en">Project 04 · SHEIN F2</div>
+            <div class="kpi-tile-src" data-lang="zh">项目 04 · SHEIN F2</div>
+          </a>
         </div>
 
-        <!-- 3-Step Narrative Strip (Strictly Aligned with Application Essay) -->
-        <div class="origin-strip">
-          <div class="origin-step">
-            <div class="origin-step-num" data-lang="en">Phase 01 · Why I Started It</div>
-            <div class="origin-step-num" data-lang="zh">阶段 01 · 为什么开始做这个项目</div>
-            <h3 data-lang="en">Eliminating Emotional Trading</h3>
-            <h3 data-lang="zh">把情绪踢出美股交易决策</h3>
-            <p data-lang="en">When I began trading U.S. equities in early 2026, my worst drawdowns came from emotional reactions—chasing breakouts late and selling into short-term panic. I set out to codify a strictly rule-based daily strategy researched and audited by AI agents.</p>
-            <p data-lang="zh">2026 年初开始交易美股时，我发现自己最大的亏损完全源于情绪化操作——上涨时追高、回调时恐慌割肉。我决定彻底用规则代替主观判断，用 AI Agents 来研究、验证并执行基于规则的美股日频策略。</p>
+        <!-- Project index: 60–90 second reading path -->
+        <div class="proj-index">
+          <div class="proj-index-head" data-lang="en">Five projects · suggested reading path (each card links to its evidence)</div>
+          <div class="proj-index-head" data-lang="zh">五个项目 · 建议阅读路径（每张卡片均可跳转到对应证据）</div>
+          <div class="proj-index-grid">
+            <a class="pi-card pi-featured" href="#platform">
+              <span class="pi-num">01</span>
+              <span class="pi-title" data-lang="en">Multi-Agent Quantitative Research Platform &amp; Leveraged ETF Timing Study</span>
+              <span class="pi-title" data-lang="zh">多智能体量化研究平台与杠杆 ETF 择时研究</span>
+              <span class="pi-meta" data-lang="en">Oct 2026 – present · governance, artifacts, trial ledger</span>
+              <span class="pi-meta" data-lang="zh">2026 年 10 月至今 · 治理流程、真实产物、回测台账</span>
+            </a>
+            <a class="pi-card" href="#llm-leakage">
+              <span class="pi-num">02</span>
+              <span class="pi-title" data-lang="en">Empirical Study on LLM Backtesting Memory Leakage</span>
+              <span class="pi-title" data-lang="zh">LLM 回测记忆泄漏实证研究</span>
+              <span class="pi-meta" data-lang="en">2026 · 782-step weekly replay</span>
+              <span class="pi-meta" data-lang="zh">2026 · 782 步周频回放</span>
+            </a>
+            <a class="pi-card" href="#worldquant">
+              <span class="pi-num">03</span>
+              <span class="pi-title" data-lang="en">WorldQuant BRAIN Quantitative Alpha Research</span>
+              <span class="pi-title" data-lang="zh">WorldQuant BRAIN 量化 Alpha 研究</span>
+              <span class="pi-meta" data-lang="en">Nov 2026 · 66 ACTIVE alphas (in-sample)</span>
+              <span class="pi-meta" data-lang="zh">2026 年 11 月 · 66 支 ACTIVE（样本内）</span>
+            </a>
+            <a class="pi-card" href="#shein">
+              <span class="pi-num">04</span>
+              <span class="pi-title" data-lang="en">SHEIN AI Innovation Challenge F2: Load Consolidation Optimization</span>
+              <span class="pi-title" data-lang="zh">SHEIN AI 创新挑战赛 F2：合单装载优化</span>
+              <span class="pi-meta" data-lang="en">2026 · solo entry, submitted</span>
+              <span class="pi-meta" data-lang="zh">2026 · 个人参赛，已提交</span>
+            </a>
+            <a class="pi-card" href="#tariffdesk">
+              <span class="pi-num">05</span>
+              <span class="pi-title" data-lang="en">TariffDesk — Shopify customs classification app</span>
+              <span class="pi-title" data-lang="zh">TariffDesk — Shopify 海关归类应用</span>
+              <span class="pi-meta" data-lang="en">In testing · three-tier confidence protocol</span>
+              <span class="pi-meta" data-lang="zh">测试中 · 三档置信度协议</span>
+            </a>
           </div>
-          <div class="origin-step">
-            <div class="origin-step-num" data-lang="en">Phase 02 · What Broke &amp; How I Fixed It</div>
-            <div class="origin-step-num" data-lang="zh">阶段 02 · 核心工程瓶颈与架构重构</div>
-            <h3 data-lang="en">Stopping the Infinite Rerun Loop</h3>
-            <h3 data-lang="zh">终结无限重跑死循环与 Token 爆炸</h3>
-            <p data-lang="en">Early peer agents had no definition of "good enough"—they looped endlessly over <code>0.001%</code> rounding differences, burning my token budget. I refactored the system into <strong>1 Leader + Parallel Workers</strong> with explicit error tolerances and 150-char summary handoffs.</p>
-            <p data-lang="zh">早期让多个 Agent 分别抓数据、跑回测、互相复核，但它们没有“什么叫够好”的标准，会因 <code>0.001%</code> 的浮点舍入误差陷入无限重跑死循环。我将其重构为 <strong>1 Leader + 并行 Workers</strong>，设定明确误差容忍度与 150 字结构化摘要交接。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT 01: OVERVIEW -->
+    <section id="platform" aria-labelledby="platform-heading">
+      <div class="sec-header">
+        <div class="sec-eyebrow">
+          <span data-lang="en">Project 01 · Oct 2026 – present · Independent project</span>
+          <span data-lang="zh">项目 01 · 2026 年 10 月至今 · 独立项目</span>
+        </div>
+        <h2 id="platform-heading" class="sec-title">
+          <span data-lang="en">Multi-Agent Quantitative Research Platform &amp; Leveraged ETF Timing Study</span>
+          <span data-lang="zh">多智能体量化研究平台与杠杆 ETF 择时研究</span>
+        </h2>
+        <p class="sec-desc" data-lang="en">
+          A research system in which AI models write the code and run the studies, but no model is allowed to accept its own work. The interesting part is not any single backtest; it is the governance that decides which results are trusted.
+        </p>
+        <p class="sec-desc" data-lang="zh">
+          在这个研究系统里，AI 模型负责写代码、跑研究，但任何模型都不能验收自己的产出。重点不在某一条回测，而在于“哪些结果可以被信任”的治理机制。
+        </p>
+      </div>
+
+      <div class="p1-grid">
+        <div class="p1-col">
+          <div class="p1-block">
+            <h3 data-lang="en">Governance: author and verifier are always separate</h3>
+            <h3 data-lang="zh">治理：作者与验收者严格分离</h3>
+            <ul class="proj-list" data-lang="en">
+              <li><strong>Multi-model pipeline:</strong> GPT, Gemini and Claude work in a leader–worker–independent-verifier pipeline. The model that produced a result never signs it off.</li>
+              <li><strong>Rule changes are experiments:</strong> every change to the workflow needs a backup, positive and negative tests, an observation window and an explicit keep-or-roll-back decision.</li>
+              <li><strong>One-click pre-check:</strong> on its first day in service it blocked a configuration conflict before it reached the pipeline.</li>
+            </ul>
+            <ul class="proj-list" data-lang="zh">
+              <li><strong>多模型流水线：</strong> GPT、Gemini、Claude 组成“组长–工作者–独立验收者”流水线；产出结果的模型永远不能给自己签收。</li>
+              <li><strong>规则变更即实验：</strong> 每次改流程都要求先备份、做正反测试、设观察期，并明确判定保留或回滚。</li>
+              <li><strong>一键预检：</strong> 上线首日即拦截了一次配置冲突，未让其进入流水线。</li>
+            </ul>
           </div>
-          <div class="origin-step">
-            <div class="origin-step-num" data-lang="en">Phase 03 · Where It Stands Today</div>
-            <div class="origin-step-num" data-lang="zh">阶段 03 · 当前真实进展与边界</div>
-            <h3 data-lang="en">Signal vs. Overfitting in Testing</h3>
-            <h3 data-lang="zh">在冲突回测中区分真实信号与过拟合</h3>
-            <p data-lang="en">A rule that shines in <code>1997–2011</code> often fails in <code>2012–2025</code> or crashes in <code>1934–1985</code>. Rather than curve-fitting until backtests look pretty, our current work focuses on statistical gates that reject false positives across regimes.</p>
-            <p data-lang="zh">在 <code>1997–2011</code> 开发段表现优异的规则，往往在 <code>2012–2025</code> 留出段反转，或在 <code>1934–1985</code> 极端行情中崩溃。我们拒绝拼凑好看的曲线，重点用严苛的统计门禁剔除跨周期假阳性。</p>
+
+          <div class="p1-block">
+            <h3 data-lang="en">Scale: running 24/7 in the cloud</h3>
+            <h3 data-lang="zh">规模：云端 24/7 运行</h3>
+            <ul class="proj-list" data-lang="en">
+              <li>About <strong>1,000 task cards</strong> and <strong>846 independent re-computation verifications</strong>.</li>
+              <li>Migrated to <strong>Google Compute Engine (GCE)</strong>, running 24/7: <strong>255 research batches</strong> to date, plus an automated daily email signal.</li>
+            </ul>
+            <ul class="proj-list" data-lang="zh">
+              <li>约 <strong>1,000 张任务卡</strong>、<strong>846 次独立复算验收</strong>。</li>
+              <li>已迁至 <strong>Google Compute Engine (GCE)</strong> 24/7 运行，累计 <strong>255 个研究批次</strong>，每日自动发送邮件信号。</li>
+            </ul>
           </div>
+
+          <div class="p1-block">
+            <h3 data-lang="en">Leveraged ETF timing study</h3>
+            <h3 data-lang="zh">杠杆 ETF 择时研究</h3>
+            <ul class="proj-list" data-lang="en">
+              <li><strong>Data discipline:</strong> 1997–2011 development window; 2012 onwards sealed as a single out-of-sample lock.</li>
+              <li><strong>Breadth:</strong> about <strong>140 rules</strong> and <strong>1,296 parameter sets</strong> across <strong>20+ strategy families</strong>.</li>
+              <li><strong>Overfitting control:</strong> PBO and bootstrap tests; candidates that miss the hold-out bar are vetoed outright, e.g. <strong>17.1% vs 21.3% baseline, p = 0.0005</strong>.</li>
+            </ul>
+            <ul class="proj-list" data-lang="zh">
+              <li><strong>数据纪律：</strong> 1997–2011 为开发窗，2012 年起作为一次性样本外锁定段。</li>
+              <li><strong>覆盖面：</strong> 检验约 <strong>140 条规则</strong>、<strong>1,296 组参数</strong>，覆盖 <strong>20+ 个策略家族</strong>。</li>
+              <li><strong>防过拟合：</strong> 使用 PBO 与 bootstrap；留出期不达标的候选一律否决，例如 <strong>17.1% vs 基线 21.3%，p = 0.0005</strong>。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="p1-col">
+          <div class="p1-block p1-shadow">
+            <div class="p1-shadow-head">
+              <h3 data-lang="en">Shadow strategy r024 vs baseline</h3>
+              <h3 data-lang="zh">影子策略 r024 vs 基线</h3>
+              <span class="pill pill-info" data-lang="en">Backtest · shadow-tracked daily</span>
+              <span class="pill pill-info" data-lang="zh">回测 · 每日影子跟踪</span>
+            </div>
+            <div class="mini-table-wrap">
+              <table class="mini-table">
+                <thead>
+                  <tr>
+                    <th><span data-lang="en">Metric (backtest)</span><span data-lang="zh">指标（回测）</span></th>
+                    <th class="num">r024</th>
+                    <th class="num"><span data-lang="en">Baseline</span><span data-lang="zh">基线</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span data-lang="en">Annualized return</span><span data-lang="zh">年化收益</span></td>
+                    <td class="num">25.5%</td>
+                    <td class="num">21.8%</td>
+                  </tr>
+                  <tr>
+                    <td><span data-lang="en">Maximum drawdown</span><span data-lang="zh">最大回撤</span></td>
+                    <td class="num">−35.2%</td>
+                    <td class="num">−43.4%</td>
+                  </tr>
+                  <tr>
+                    <td>Calmar</td>
+                    <td class="num">0.725</td>
+                    <td class="num">0.503</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="p1-note" data-lang="en">
+              A backtest is not evidence of future returns. r024 is therefore only tracked as a daily shadow; live trading is frozen by rule until <strong>April 2027</strong>.
+            </p>
+            <p class="p1-note" data-lang="zh">
+              回测不代表未来收益。因此 r024 目前只做每日影子跟踪，实盘按规则冻结至 <strong>2027 年 4 月</strong>。
+            </p>
+          </div>
+
+          <div class="p1-block">
+            <h3 data-lang="en">How a rule change is accepted</h3>
+            <h3 data-lang="zh">一条规则变更如何被接受</h3>
+            <ol class="gov-steps">
+              <li><b data-lang="en">Backup</b><b data-lang="zh">备份</b><span data-lang="en">snapshot before editing</span><span data-lang="zh">改动前先留快照</span></li>
+              <li><b data-lang="en">Positive / negative tests</b><b data-lang="zh">正反测试</b><span data-lang="en">must pass good input and reject bad input</span><span data-lang="zh">好输入须通过、坏输入须拒绝</span></li>
+              <li><b data-lang="en">Observation window</b><b data-lang="zh">观察期</b><span data-lang="en">run in production under watch</span><span data-lang="zh">在生产中带观察运行</span></li>
+              <li><b data-lang="en">Keep or roll back</b><b data-lang="zh">保留或回滚</b><span data-lang="en">explicit decision when the window ends</span><span data-lang="zh">观察期满必须明确裁定</span></li>
+            </ol>
+          </div>
+
+          <div class="p1-links">
+            <a href="#architecture" class="mini-btn active"><span data-lang="en">Architecture ↓</span><span data-lang="zh">架构演进 ↓</span></a>
+            <a href="#under-the-hood" class="mini-btn"><span data-lang="en">Real artifacts ↓</span><span data-lang="zh">真实产物 ↓</span></a>
+            <a href="#overfitting-puzzle" class="mini-btn"><span data-lang="en">Trial ledger ↓</span><span data-lang="zh">回测台账 ↓</span></a>
+            <a href="https://github.com/animeinc/strategy-vault-showcase" target="_blank" rel="noopener noreferrer" class="mini-btn"><span data-lang="en">GitHub repo ↗</span><span data-lang="zh">GitHub 仓库 ↗</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-step narrative strip -->
+      <div class="origin-strip">
+        <div class="origin-step">
+          <div class="origin-step-num" data-lang="en">Phase 01 · Why I started</div>
+          <div class="origin-step-num" data-lang="zh">阶段 01 · 为什么开始</div>
+          <h3 data-lang="en">Taking emotion out of trading</h3>
+          <h3 data-lang="zh">把情绪踢出交易决策</h3>
+          <p data-lang="en">When I began trading U.S. equities in early 2026, my worst losses came from emotional reactions: chasing rallies late and selling into short-term panic. I decided to replace judgment with rules that AI agents research and that a separate agent verifies.</p>
+          <p data-lang="zh">2026 年初开始交易美股后，我发现最大的亏损来自情绪化操作：追高、恐慌割肉。于是决定用规则替代主观判断，由 AI Agents 研究规则，再由另一个 Agent 独立验证。</p>
+        </div>
+        <div class="origin-step">
+          <div class="origin-step-num" data-lang="en">Phase 02 · What broke</div>
+          <div class="origin-step-num" data-lang="zh">阶段 02 · 哪里出了问题</div>
+          <h3 data-lang="en">Agents with no definition of “good enough”</h3>
+          <h3 data-lang="zh">Agent 不知道什么叫“够好”</h3>
+          <p data-lang="en">Early peer agents looped endlessly over <code>0.001%</code> rounding differences, and one checker even imported the code it was meant to check. I rebuilt the system around a leader, explicit tolerances, negative fixtures and a verifier that is never the author.</p>
+          <p data-lang="zh">早期平级 Agent 会为 <code>0.001%</code> 的舍入差无限重跑，还出现过检查器直接 import 被检查代码自证通过。我据此重构为：组长统筹、明确容差、负例夹具，以及“验收者永远不是作者”。</p>
+        </div>
+        <div class="origin-step">
+          <div class="origin-step-num" data-lang="en">Phase 03 · Where it stands</div>
+          <div class="origin-step-num" data-lang="zh">阶段 03 · 当前进展</div>
+          <h3 data-lang="en">24/7 in the cloud, skeptical by design</h3>
+          <h3 data-lang="zh">云端 24/7 运行，默认存疑</h3>
+          <p data-lang="en">The platform now runs on GCE (255 batches). Most candidates are rejected at the hold-out; one shadow candidate (r024) is tracked daily while live trading stays frozen until April 2027.</p>
+          <p data-lang="zh">平台现已在 GCE 上运行（255 个批次）。绝大多数候选在留出段被否决；仅一个影子候选（r024）每日跟踪，实盘冻结至 2027 年 4 月。</p>
         </div>
       </div>
     </section>
@@ -244,50 +336,50 @@
     <section id="architecture" aria-labelledby="arch-heading">
       <div class="sec-header">
         <div class="sec-eyebrow">
-          <span data-lang="en">Section 02 · Multi-Agent Workflow Engineering</span>
-          <span data-lang="zh">第 02 节 · 多智能体工作流工程迭代</span>
+          <span data-lang="en">Project 01 · Deep dive A · Workflow architecture</span>
+          <span data-lang="zh">项目 01 · 深挖 A · 工作流架构</span>
         </div>
         <h2 id="arch-heading" class="sec-title">
-          <span data-lang="en">System Architecture: From Infinite Review Loops to Leader–Worker Orchestration</span>
-          <span data-lang="zh">系统架构对比：从“无限互审死循环”到“组长–工作槽位 + 误差容忍度门禁”</span>
+          <span data-lang="en">From Infinite Review Loops to a Leader–Worker–Independent-Verifier Pipeline</span>
+          <span data-lang="zh">从“无限互审死循环”到“组长–工作者–独立验收者”流水线</span>
         </h2>
         <p class="sec-desc" data-lang="en">
-          How restructuring agent coordination, defining explicit numerical tolerances (<code>Decision 39</code>), and replacing full-history context dumps with structured summary handoffs (<code>handoff-meta-1</code>) cut the per-turn context payload by ~73% (character proxy; true token count not measured).
+          The first version let peer agents review each other with no stopping rule. The current version separates roles across three model families (GPT, Gemini, Claude), fixes numerical tolerances in advance (<code>Decision 39</code>), passes short structured handoffs instead of chat history, and runs 24/7 on Google Compute Engine.
         </p>
         <p class="sec-desc" data-lang="zh">
-          通过重构多智能体分工、为每项核验设定明确数值误差容忍度（<code>决定 39</code>），以及用结构化短摘要交接（<code>handoff-meta-1</code>）替代完整历史上下文传递，使单轮读入上下文字符代理下降约 73%（真实 Token 未实测）。
+          第一版让平级 Agent 互相复核且没有停止规则。现行版本把角色分给三个模型家族（GPT、Gemini、Claude），事先固定数值容差（<code>决定 39</code>），用结构化短摘要交接替代聊天历史，并在 Google Compute Engine 上 24/7 运行。
         </p>
       </div>
 
-      <!-- Quantified Impact KPIs -->
+      <!-- Governance KPIs -->
       <div class="kpi-banner">
         <div class="kpi-card">
-          <div class="kpi-val">7 slots</div>
-          <div class="kpi-label" data-lang="en">Parallel Research Slots</div>
-          <div class="kpi-label" data-lang="zh">并行研究槽位</div>
-          <div class="kpi-sub" data-lang="en">Parallel slot queues (<code>C1</code>, <code>C2</code>, <code>G1–G5</code>) + single-pass tolerance gate</div>
-          <div class="kpi-sub" data-lang="zh">并行槽位队列（<code>C1</code>, <code>C2</code>, <code>G1–G5</code>）+ 容差门禁一轮收口</div>
+          <div class="kpi-val">~1,000</div>
+          <div class="kpi-label" data-lang="en">Task cards</div>
+          <div class="kpi-label" data-lang="zh">任务卡</div>
+          <div class="kpi-sub" data-lang="en">Self-contained contracts with positive / negative fixtures</div>
+          <div class="kpi-sub" data-lang="zh">自包含任务合同，附正 / 负例夹具</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-val">~73%</div>
-          <div class="kpi-label" data-lang="en">Context Payload Cut (char proxy)</div>
-          <div class="kpi-label" data-lang="zh">单轮读入字符下降（代理）</div>
-          <div class="kpi-sub" data-lang="en">Measured 72.8% context payload drop (<code>8,551</code> → <code>2,329</code> chars/turn)</div>
-          <div class="kpi-sub" data-lang="zh">实测单轮读入字符代理下降 72.8%（<code>8,551</code> → <code>2,329</code> 字符/轮）</div>
+          <div class="kpi-val">846</div>
+          <div class="kpi-label" data-lang="en">Independent verifications</div>
+          <div class="kpi-label" data-lang="zh">独立复算验收</div>
+          <div class="kpi-sub" data-lang="en">Re-computed by a verifier who is not the author</div>
+          <div class="kpi-sub" data-lang="zh">由非作者的验收方异路径复算</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val">255</div>
+          <div class="kpi-label" data-lang="en">GCE 24/7 research batches</div>
+          <div class="kpi-label" data-lang="zh">GCE 24/7 研究批次</div>
+          <div class="kpi-sub" data-lang="en">Plus an automated daily email signal</div>
+          <div class="kpi-sub" data-lang="zh">另有每日自动邮件信号</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-val">±0.05 pp</div>
-          <div class="kpi-label" data-lang="en">Explicit Metric Tolerance</div>
+          <div class="kpi-label" data-lang="en">Explicit metric tolerance</div>
           <div class="kpi-label" data-lang="zh">明确指标误差容忍度</div>
-          <div class="kpi-sub" data-lang="en"><code>≤$0.01</code> row rounding logged only; stops infinite agent re-runs</div>
-          <div class="kpi-sub" data-lang="zh">单行费用舍入 <code>≤$0.01</code> 只记日志不重跑，终结死循环</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-val">≤150 chars</div>
-          <div class="kpi-label" data-lang="en">Structured Handoff Card</div>
-          <div class="kpi-label" data-lang="zh">结构化短摘要交接</div>
-          <div class="kpi-sub" data-lang="en">5-field <code>DONE.md</code> + <code>DONE.meta.json</code> sidecar; zero chat history bloat</div>
-          <div class="kpi-sub" data-lang="zh">5 项 <code>DONE.md</code> + <code>DONE.meta.json</code> 机器元数据，告别长历史堆积</div>
+          <div class="kpi-sub" data-lang="en">Differences inside the band are logged, never re-run</div>
+          <div class="kpi-sub" data-lang="zh">容差带内的尾差只记日志，不再重跑</div>
         </div>
       </div>
 
@@ -359,69 +451,66 @@
         <!-- AFTER PANEL -->
         <div class="arch-panel after">
           <div class="arch-header">
-            <h3 data-lang="en">After: 1 Leader + Parallel Workers + Tolerance Gate</h3>
-            <h3 data-lang="zh">重构后：1 组长 + 并行工作槽位 + 误差容忍度门禁</h3>
+            <h3 data-lang="en">After: Leader + Workers + Independent Verifier</h3>
+            <h3 data-lang="zh">重构后：组长 + 工作者 + 独立验收者</h3>
             <span class="pill pill-win" data-lang="en">Current Production Workflow</span>
             <span class="pill pill-win" data-lang="zh">现行生产工作流</span>
           </div>
 
           <div class="diagram-box" aria-label="After Architecture Diagram">
-            <svg viewBox="0 0 500 185" style="width:100%;height:auto;display:block" role="img">
+            <svg viewBox="0 0 500 200" style="width:100%;height:auto;display:block" role="img">
               <defs>
                 <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                   <path d="M 0 1 L 10 5 L 0 9 z" fill="#196f43" />
                 </marker>
               </defs>
-              <rect x="12" y="42" width="118" height="76" rx="6" fill="none" stroke="#196f43" stroke-width="1.6" />
-              <text x="71" y="64" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">1 Leader Agent</text>
-              <text x="71" y="81" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="#8d9b95">leader.py / brief.py</text>
-              <text x="71" y="96" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#196f43">≤4.5KB Task Contract</text>
-              <text x="71" y="109" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#196f43">+ P1/N1 Fixtures</text>
+              <text x="250" y="12" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="#8d9b95">GPT · Gemini · Claude — author ≠ verifier</text>
 
-              <rect x="166" y="16" width="142" height="36" rx="5" fill="none" stroke="#196f43" stroke-width="1.3" />
-              <text x="237" y="38" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor">Worker C1 (Ops/Kit)</text>
+              <rect x="10" y="30" width="120" height="84" rx="6" fill="none" stroke="#196f43" stroke-width="1.6" />
+              <text x="70" y="52" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">Leader</text>
+              <text x="70" y="69" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#196f43">Task contract</text>
+              <text x="70" y="83" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#196f43">+ P1/N1 fixtures</text>
+              <text x="70" y="97" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#196f43">+ one-click precheck</text>
 
-              <rect x="166" y="62" width="142" height="36" rx="5" fill="none" stroke="#196f43" stroke-width="1.3" />
-              <text x="237" y="84" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor">Worker C2 (Research)</text>
+              <rect x="166" y="30" width="140" height="36" rx="5" fill="none" stroke="#196f43" stroke-width="1.3" />
+              <text x="236" y="46" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">Worker (author)</text>
+              <text x="236" y="59" text-anchor="middle" font-size="8.5" font-family="IBM Plex Mono, monospace" fill="#8d9b95">code + study + DONE.md</text>
 
-              <rect x="166" y="108" width="142" height="36" rx="5" fill="none" stroke="#196f43" stroke-width="1.3" />
-              <text x="237" y="130" text-anchor="middle" font-size="10.5" font-family="IBM Plex Mono, monospace" fill="currentColor">Workers G1–G5 (Verify)</text>
+              <rect x="166" y="80" width="140" height="36" rx="5" fill="none" stroke="#196f43" stroke-width="1.3" />
+              <text x="236" y="96" text-anchor="middle" font-size="10.5" font-weight="600" fill="currentColor">Independent verifier</text>
+              <text x="236" y="109" text-anchor="middle" font-size="8.5" font-family="IBM Plex Mono, monospace" fill="#8d9b95">other model family</text>
 
-              <rect x="338" y="24" width="152" height="112" rx="6" fill="#e1f3e9" stroke="#a3d9bc" stroke-width="1.5" />
-              <text x="414" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#196f43">Tolerance &amp; Handoff</text>
-              <text x="414" y="62" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="#196f43">Metric tol: ±0.05 pp</text>
-              <text x="414" y="77" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="#196f43">Cost diff ≤$0.01: Log</text>
-              <text x="414" y="92" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="#196f43">Float: rtol=1e-9</text>
-              <text x="414" y="110" text-anchor="middle" font-size="9.5" font-weight="600" font-family="IBM Plex Mono, monospace" fill="#196f43">DONE.md (≤150 chars)</text>
-              <text x="414" y="124" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#196f43">+ DONE.meta.json</text>
+              <rect x="340" y="24" width="150" height="98" rx="6" fill="#e1f3e9" stroke="#a3d9bc" stroke-width="1.5" />
+              <text x="415" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#196f43">Tolerance gate</text>
+              <text x="415" y="61" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="#196f43">Metrics: ±0.05 pp</text>
+              <text x="415" y="76" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="#196f43">Cost ≤$0.01: log only</text>
+              <text x="415" y="91" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="#196f43">Floats: rtol=1e-9</text>
+              <text x="415" y="110" text-anchor="middle" font-size="9" font-weight="600" font-family="IBM Plex Mono, monospace" fill="#196f43">→ evaluation ledger</text>
 
-              <line x1="130" y1="62" x2="164" y2="34" stroke="#196f43" stroke-width="1.4" marker-end="url(#arr-green)" />
-              <line x1="130" y1="80" x2="164" y2="80" stroke="#196f43" stroke-width="1.4" marker-end="url(#arr-green)" />
-              <line x1="130" y1="98" x2="164" y2="126" stroke="#196f43" stroke-width="1.4" marker-end="url(#arr-green)" />
+              <line x1="130" y1="56" x2="164" y2="48" stroke="#196f43" stroke-width="1.4" marker-end="url(#arr-green)" />
+              <line x1="236" y1="66" x2="236" y2="78" stroke="#196f43" stroke-width="1.4" marker-end="url(#arr-green)" />
+              <line x1="306" y1="98" x2="338" y2="80" stroke="#196f43" stroke-width="1.4" marker-end="url(#arr-green)" />
 
-              <line x1="308" y1="34" x2="336" y2="60" stroke="#196f43" stroke-width="1.4" marker-end="url(#arr-green)" />
-              <line x1="308" y1="80" x2="336" y2="80" stroke="#196f43" stroke-width="1.4" marker-end="url(#arr-green)" />
-              <line x1="308" y1="126" x2="336" y2="100" stroke="#196f43" stroke-width="1.4" marker-end="url(#arr-green)" />
+              <rect x="10" y="140" width="480" height="26" rx="4" fill="none" stroke="#196f43" stroke-width="1.2" stroke-dasharray="4,3" />
+              <text x="250" y="157" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="#196f43">Google Compute Engine · 24/7 · 255 batches · daily email signal</text>
 
-              <path d="M 414 136 L 414 164 L 71 164 L 71 120" fill="none" stroke="#196f43" stroke-width="1.5" marker-end="url(#arr-green)" />
-              <text x="245" y="177" text-anchor="middle" font-size="10" font-family="IBM Plex Mono, monospace" fill="#196f43" data-lang="en">
-                Delta Packet Only (2,329 chars vs 8,551 chars = -72.8% context read)
-              </text>
-              <text x="245" y="177" text-anchor="middle" font-size="10" font-family="IBM Plex Mono, monospace" fill="#196f43" data-lang="zh">
-                仅传差量包（2,329 字符 vs 8,551 字符 = 单轮读入降 72.8%）
-              </text>
+              <path d="M 415 122 L 415 132 L 70 132 L 70 116" fill="none" stroke="#196f43" stroke-width="1.4" marker-end="url(#arr-green)" />
+              <text x="250" y="188" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="#196f43" data-lang="en">Leader reads a short delta packet, not the chat history</text>
+              <text x="250" y="188" text-anchor="middle" font-size="9.5" font-family="IBM Plex Mono, monospace" fill="#196f43" data-lang="zh">组长每轮只读差量短包，不读聊天历史</text>
             </svg>
           </div>
 
           <ul class="arch-points" data-lang="en">
-            <li><strong>1 Leader + Parallel Slot Queues:</strong> The Leader Agent (<code>leader.py</code>) writes self-contained task contracts (<code>≤4,500B</code>) with pre-computed positive/negative test fixtures (<code>g5-pos.json</code> / <code>g5-neg.json</code>). Workers claim tasks atomically from isolated queues without touching each other's directories.</li>
-            <li><strong>Explicit Error Tolerances (<code>Decision 39</code>):</strong> Metric reproduction within <code>±0.05 pp</code>, single-row fee rounding <code>≤$0.01</code> (<code>≤$0.05</code> batch), and metric floats within <code>1e-6</code> relative (task-card contracts tighten series checks to <code>rtol=1e-9, atol=1e-12</code>) pass automatically, provided trade direction, constituents, share rounding, cash attribution and gate verdicts are unchanged—minor diffs below threshold are logged as notes, never re-run.</li>
-            <li><strong>Short Summary Handoffs (<code>handoff_meta.py</code>):</strong> Workers output a strict 5-field <code>DONE.md</code> (<code>≤150</code> char conclusion + single literal re-check command) and an automated <code>DONE.meta.json</code> sidecar. The Leader reads compact <code>brief.py</code> delta packets (<code>≤4,000</code> chars) and rotates sessions every 3–5 turns.</li>
+            <li><strong>Separated roles across model families:</strong> GPT, Gemini and Claude act as leader, worker (author) and independent verifier. Cards that touch code or numbers are preferably accepted by a different model family from the author.</li>
+            <li><strong>Explicit error tolerances (<code>Decision 39</code>):</strong> metric reproduction within <code>±0.05 pp</code>, single-row fee rounding <code>≤$0.01</code>, metric floats within <code>1e-6</code> relative (task-card contracts set stricter <code>rtol=1e-9, atol=1e-12</code> on series). Differences inside the band are logged as notes and never trigger a re-run.</li>
+            <li><strong>Governed rule changes:</strong> every workflow change needs a backup, positive and negative tests, an observation window and a keep-or-roll-back decision. A one-click pre-check blocked a configuration conflict on its first day.</li>
+            <li><strong>Short structured handoffs:</strong> workers end with a 5-field <code>DONE.md</code> (≤150-char conclusion + one re-check command) and a machine sidecar; the leader reads a compact delta packet instead of the full history.</li>
           </ul>
           <ul class="arch-points" data-lang="zh">
-            <li><strong>1 组长 + 并行槽位队列：</strong> 组长 Agent（<code>leader.py</code>）派发自包含任务合同（<code>≤4,500B</code>）与预计算的已知答案正/负夹具（<code>g5-pos.json</code> / <code>g5-neg.json</code>）。各 Worker 从各自槽位原子认领、隔离写入，互不踩踏。</li>
-            <li><strong>明确误差容忍度（<code>决定 39</code>）：</strong> 异路径复算核心指标容差 <code>±0.05</code> 个百分点、参考费用舍入单行 <code>≤$0.01</code>（整批 <code>≤$0.05</code>）、指标浮点相对误差 <code>1e-6</code>（各任务卡合同对序列另定更严的 <code>rtol=1e-9, atol=1e-12</code>）；只要不改变交易方向、名单、整股取整、资金归属与门槛判定，微小尾差只记日志备查，不再重跑。</li>
-            <li><strong>结构化短摘要交接（<code>handoff_meta.py</code>）：</strong> Worker 结束时只交 5 项 <code>DONE.md</code>（结论 <code>≤150</code> 字 + 单条复算命令）并自动生成 <code>DONE.meta.json</code>；组长每轮只读 <code>brief.py</code> 差量包（<code>≤4,000</code> 字符）并按 3–5 轮周期换新会话。</li>
+            <li><strong>跨模型家族分工：</strong> GPT、Gemini、Claude 分别担任组长、工作者（作者）与独立验收者；涉及代码或数值的卡优先由与作者不同家族的模型验收。</li>
+            <li><strong>明确误差容忍度（<code>决定 39</code>）：</strong> 指标复算容差 <code>±0.05</code> 个百分点、单行费用舍入 <code>≤$0.01</code>、指标浮点相对误差 <code>1e-6</code>（任务卡合同对序列另定更严的 <code>rtol=1e-9, atol=1e-12</code>）；容差带内尾差只记日志，不触发重跑。</li>
+            <li><strong>规则变更受治理：</strong> 每次改流程须备份、正反测试、观察期与保留/回滚判断；一键预检上线首日即拦截一次配置冲突。</li>
+            <li><strong>结构化短摘要交接：</strong> 工作者以 5 项 <code>DONE.md</code>（结论 ≤150 字 + 单条复算命令）和机器 sidecar 收尾；组长只读差量短包，不读完整历史。</li>
           </ul>
         </div>
 
@@ -432,8 +521,8 @@
     <section id="under-the-hood" aria-labelledby="hood-heading">
       <div class="sec-header">
         <div class="sec-eyebrow">
-          <span data-lang="en">Section 03 · Real Desensitized Engineering Slices</span>
-          <span data-lang="zh">第 03 节 · 真实脱敏工程产物切片</span>
+          <span data-lang="en">Project 01 · Deep dive B · Real desensitized artifacts</span>
+          <span data-lang="zh">项目 01 · 深挖 B · 真实脱敏工程产物</span>
         </div>
         <h2 id="hood-heading" class="sec-title">
           <span data-lang="en">Under the Hood: Contracts, Tolerance Gates &amp; Execution Logs</span>
@@ -653,8 +742,8 @@ $ python3 -B 03-research/QLD/2026-11-07-qld-ndx-vardrain-arb-dev/check.py
     <section id="overfitting-puzzle" aria-labelledby="overfitting-heading">
       <div class="sec-header">
         <div class="sec-eyebrow">
-          <span data-lang="en">Section 04 · Empirical Reality &amp; Statistical Discipline</span>
-          <span data-lang="zh">第 04 节 · 真实回测案例与过拟合难题</span>
+          <span data-lang="en">Project 01 · Deep dive C · Backtests &amp; statistical discipline</span>
+          <span data-lang="zh">项目 01 · 深挖 C · 真实回测案例与统计纪律</span>
         </div>
         <h2 id="overfitting-heading" class="sec-title">
           <span data-lang="en">Sample Backtests &amp; The Overfitting Puzzle</span>
@@ -1023,16 +1112,317 @@ $ python3 -B 03-research/QLD/2026-11-07-qld-ndx-vardrain-arb-dev/check.py
 
     </section>
 
+
+    <!-- PROJECT 02: LLM BACKTESTING MEMORY LEAKAGE -->
+    <section id="llm-leakage" aria-labelledby="llm-heading">
+      <div class="sec-header">
+        <div class="sec-eyebrow">
+          <span data-lang="en">Project 02 · 2026 · Empirical study</span>
+          <span data-lang="zh">项目 02 · 2026 · 实证研究</span>
+        </div>
+        <h2 id="llm-heading" class="sec-title">
+          <span data-lang="en">Empirical Study on LLM Backtesting Memory Leakage</span>
+          <span data-lang="zh">LLM 回测记忆泄漏实证研究</span>
+        </h2>
+        <p class="sec-desc" data-lang="en">
+          If a language model has read about 2000–2011 during training, its “backtest” over those years may simply be recall. I ran a <strong>782-step weekly replay across 1997–2011</strong> to measure how much of the apparent skill is memory, and what remains once memory is removed.
+        </p>
+        <p class="sec-desc" data-lang="zh">
+          如果语言模型在训练中读过 2000–2011 年的历史，它在这些年份上的“回测”很可能只是回忆。我在 <strong>1997–2011 年做了 782 步周频回放</strong>，测量表面能力中有多少来自记忆，以及剔除记忆后还剩多少。
+        </p>
+      </div>
+
+      <div class="llm-grid">
+        <div class="chart-card">
+          <div class="chart-head">
+            <h3 data-lang="en">Step 1 · Can the model tell which year it is?</h3>
+            <h3 data-lang="zh">第 1 步 · 模型能认出现在是哪一年吗？</h3>
+            <span class="chart-sub" data-lang="en">Year-identification probing accuracy</span>
+            <span class="chart-sub" data-lang="zh">年份识别探针准确率</span>
+          </div>
+          <div class="hbar-chart" role="img" aria-label="Probing accuracy: 78% unanonymized versus 15% with strong anonymization and synthetic market control">
+            <div class="hbar-row">
+              <div class="hbar-label">
+                <span data-lang="en">Unanonymized</span>
+                <span data-lang="zh">未匿名化</span>
+              </div>
+              <div class="hbar-track"><div class="hbar-fill hbar-warn" style="width:78%"></div></div>
+              <div class="hbar-val">78%</div>
+              <div class="hbar-note" data-lang="en">recognizes the 2000 dot-com crash</div>
+              <div class="hbar-note" data-lang="zh">能识破 2000 年互联网泡沫破裂</div>
+            </div>
+            <div class="hbar-row">
+              <div class="hbar-label">
+                <span data-lang="en">Strong anonymization + synthetic market control</span>
+                <span data-lang="zh">强匿名化 + 合成市场对照</span>
+              </div>
+              <div class="hbar-track"><div class="hbar-fill hbar-ok" style="width:15%"></div></div>
+              <div class="hbar-val">15%</div>
+              <div class="hbar-note" data-lang="en">≈ random chance</div>
+              <div class="hbar-note" data-lang="zh">≈ 随机水平</div>
+            </div>
+            <div class="hbar-axis" aria-hidden="true"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-head">
+            <h3 data-lang="en">Step 2 · What is left once memory is removed?</h3>
+            <h3 data-lang="zh">第 2 步 · 剔除记忆后还剩什么？</h3>
+            <span class="chart-sub" data-lang="en">Excess return, percentage points</span>
+            <span class="chart-sub" data-lang="zh">超额收益（百分点）</span>
+          </div>
+          <svg class="ci-plot" viewBox="0 0 560 170" role="img" aria-label="Real minus synthetic spread -0.01% with 90% confidence interval -2.3% to +2.1%; versus equal-exposure static portfolio -0.40%">
+            <line class="ci-zero" x1="290" y1="14" x2="290" y2="132" />
+            <text class="ci-text" x="60" y="34" data-lang="en">Real − synthetic spread</text>
+            <text class="ci-text" x="60" y="34" data-lang="zh">真实 − 合成市场 收益差</text>
+            <line class="ci-whisker" x1="113.7" y1="52" x2="451" y2="52" />
+            <line class="ci-whisker" x1="113.7" y1="44" x2="113.7" y2="60" />
+            <line class="ci-whisker" x1="451" y1="44" x2="451" y2="60" />
+            <circle class="ci-dot" cx="289.2" cy="52" r="6" />
+            <text class="ci-val" x="462" y="57">−0.01%</text>
+            <text class="ci-small" x="113.7" y="76" text-anchor="middle">−2.3%</text>
+            <text class="ci-small" x="451" y="76" text-anchor="middle">+2.1%</text>
+            <text class="ci-small" x="282" y="76" text-anchor="end" data-lang="en">90% CI</text>
+            <text class="ci-small" x="282" y="76" text-anchor="end" data-lang="zh">90% 置信区间</text>
+
+            <text class="ci-text" x="60" y="100" data-lang="en">vs equal-exposure static portfolio</text>
+            <text class="ci-text" x="60" y="100" data-lang="zh">相对同敞口静态组合</text>
+            <circle class="ci-dot ci-dot-alt" cx="259.3" cy="116" r="6" />
+            <text class="ci-val" x="300" y="121">−0.40%</text>
+
+            <line class="ci-axis" x1="60" y1="140" x2="520" y2="140" />
+            <g class="ci-small" text-anchor="middle">
+              <text x="60" y="158">−3%</text>
+              <text x="136.7" y="158">−2%</text>
+              <text x="213.3" y="158">−1%</text>
+              <text x="290" y="158">0</text>
+              <text x="366.7" y="158">+1%</text>
+              <text x="443.3" y="158">+2%</text>
+              <text x="520" y="158">+3%</text>
+            </g>
+          </svg>
+          <p class="chart-foot" data-lang="en">Zero sits inside the interval: after memory is removed there is no detectable excess return.</p>
+          <p class="chart-foot" data-lang="zh">0 落在区间之内：剔除记忆后检测不到超额收益。</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong data-lang="en">Conclusion</strong>
+        <strong data-lang="zh">结论</strong>
+        <span data-lang="en">Without memory there is no excess return: −0.40% versus an equal-exposure static portfolio, and a real-minus-synthetic spread of −0.01% (90% CI [−2.3%, +2.1%]). This is a reproducible counter-example to naive LLM stock-picking backtests: a strong backtest on well-known history can be produced by recall alone.</span>
+        <span data-lang="zh">剔除记忆后无超额收益：相对同敞口静态组合 −0.40%；真实减合成市场收益差 −0.01%（90% CI [−2.3%, +2.1%]）。这构成对“naive LLM 选股回测”的可复现反证：在广为人知的历史区间上，仅靠记忆就足以造出好看的回测。</span>
+      </div>
+    </section>
+
+    <!-- PROJECT 03: WORLDQUANT BRAIN -->
+    <section id="worldquant" aria-labelledby="wq-heading">
+      <div class="sec-header">
+        <div class="sec-eyebrow">
+          <span data-lang="en">Project 03 · Nov 2026 · 3 weeks (Nov 9–30, 2026)</span>
+          <span data-lang="zh">项目 03 · 2026 年 11 月 · 3 周（11 月 9–30 日）</span>
+        </div>
+        <h2 id="wq-heading" class="sec-title">
+          <span data-lang="en">WorldQuant BRAIN Quantitative Alpha Research</span>
+          <span data-lang="zh">WorldQuant BRAIN 量化 Alpha 研究</span>
+        </h2>
+        <p class="sec-desc" data-lang="en">
+          <strong>66 ACTIVE alphas</strong> on US TOP3000 (T+1 delay), each passing all platform checks. Agents search and score; every final submission is approved by me.
+        </p>
+        <p class="sec-desc" data-lang="zh">
+          在 US TOP3000（T+1 延迟）上共 <strong>66 支 ACTIVE alpha</strong>，均通过平台全部检查。智能体负责搜索与打分，每一次最终提交都由我本人审批。
+        </p>
+      </div>
+
+      <div class="wq-card">
+        <div class="wq-top">
+          <span class="insample-badge" data-lang="en">In-Sample Metrics</span>
+          <span class="insample-badge" data-lang="zh">样本内指标 (In-Sample)</span>
+          <span class="wq-caveat" data-lang="en">Platform-reported in-sample statistics across the 66 ACTIVE alphas; not out-of-sample or live performance.</span>
+          <span class="wq-caveat" data-lang="zh">以下为平台报告的 66 支 ACTIVE alpha 样本内统计，不代表样本外或实盘表现。</span>
+        </div>
+        <div class="metric-grid">
+          <div class="metric">
+            <div class="metric-label">Sharpe <span data-lang="en">(median)</span><span data-lang="zh">（中位数）</span></div>
+            <div class="metric-val">1.94</div>
+            <div class="metric-sub" data-lang="en">max 3.06 · 28 alphas ≥ 2.0</div>
+            <div class="metric-sub" data-lang="zh">最高 3.06 · 28 支 ≥ 2.0</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Fitness <span data-lang="en">(median)</span><span data-lang="zh">（中位数）</span></div>
+            <div class="metric-val">1.40</div>
+            <div class="metric-sub" data-lang="en">max 3.12</div>
+            <div class="metric-sub" data-lang="zh">最高 3.12</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label"><span data-lang="en">Annualized return (median)</span><span data-lang="zh">年化收益（中位数）</span></div>
+            <div class="metric-val">6.98%</div>
+            <div class="metric-sub" data-lang="en">in-sample</div>
+            <div class="metric-sub" data-lang="zh">样本内</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label"><span data-lang="en">Turnover (median)</span><span data-lang="zh">换手率（中位数）</span></div>
+            <div class="metric-val">10.7%</div>
+            <div class="metric-sub" data-lang="en">in-sample</div>
+            <div class="metric-sub" data-lang="zh">样本内</div>
+          </div>
+        </div>
+
+        <h3 class="wq-sub" data-lang="en">Human–AI collaboration funnel</h3>
+        <h3 class="wq-sub" data-lang="zh">人机协作漏斗</h3>
+        <ol class="flow">
+          <li><b>5,700+</b><span data-lang="en">candidates backtested</span><span data-lang="zh">候选完成回测</span></li>
+          <li><b>7</b><span data-lang="en">quality checks</span><span data-lang="zh">道质量检查</span></li>
+          <li><b>&lt; 0.70</b><span data-lang="en">self-correlation</span><span data-lang="zh">自相关上限</span></li>
+          <li><b>Δ</b><span data-lang="en">portfolio incremental scoring</span><span data-lang="zh">组合增量打分</span></li>
+          <li class="flow-human"><b data-lang="en">Human</b><b data-lang="zh">人工</b><span data-lang="en">final submission approval</span><span data-lang="zh">最终提交审批</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS 04–05 -->
+    <section id="more-projects" aria-labelledby="more-heading">
+      <div class="sec-header">
+        <div class="sec-eyebrow">
+          <span data-lang="en">Projects 04–05 · Applied optimization &amp; applied AI</span>
+          <span data-lang="zh">项目 04–05 · 应用优化与应用 AI</span>
+        </div>
+        <h2 id="more-heading" class="sec-title">
+          <span data-lang="en">Logistics Optimization &amp; a Cautious Customs Classifier</span>
+          <span data-lang="zh">物流装载优化与“宁拒勿猜”的海关归类工具</span>
+        </h2>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- PROJECT 04: SHEIN F2 -->
+        <article id="shein" class="proj-card">
+          <div>
+            <div class="proj-head">
+              <span class="proj-badge badge-active" data-lang="en">Project 04 · Solo entry</span>
+              <span class="proj-badge badge-active" data-lang="zh">项目 04 · 个人参赛</span>
+              <span class="proj-badge badge-done" data-lang="en">Submitted</span>
+              <span class="proj-badge badge-done" data-lang="zh">已提交</span>
+            </div>
+            <h3 class="proj-title" data-lang="en">SHEIN AI Innovation Challenge F2: Load Consolidation Optimization</h3>
+            <h3 class="proj-title" data-lang="zh">SHEIN AI 创新挑战赛 F2：合单装载优化</h3>
+            <div class="proj-period">2026</div>
+            <p class="proj-desc" data-lang="en">
+              <strong>681,664 monthly trips</strong>. Savings under three scenarios are shown below; an 8-page technical report and a reproducible codebase; <strong>all 9 allocation tiers passed the official validator</strong>.
+            </p>
+            <p class="proj-desc" data-lang="zh">
+              <strong>681,664 个月度车次</strong>。三档方案节降见下图；交付 8 页技术报告与可复现代码库；<strong>9 档分配全部通过官方校验器</strong>。
+            </p>
+            <div class="sbar-chart" role="img" aria-label="Savings: departure time-window 6.23%, mixed-load 10.9 to 15.4%, half-truck 17.7%">
+              <div class="sbar-row">
+                <span class="sbar-label" data-lang="en">Departure time-window</span>
+                <span class="sbar-label" data-lang="zh">发车时间窗</span>
+                <div class="sbar-track"><div class="sbar-fill" style="width:31.15%"></div></div>
+                <span class="sbar-val">6.23% <small>(~RMB 1.91M)</small></span>
+              </div>
+              <div class="sbar-row">
+                <span class="sbar-label" data-lang="en">Mixed-load</span>
+                <span class="sbar-label" data-lang="zh">混装</span>
+                <div class="sbar-track"><div class="sbar-fill sbar-range-lo" style="width:54.5%"></div><div class="sbar-fill sbar-range-hi" style="left:54.5%;width:22.5%"></div></div>
+                <span class="sbar-val">10.9–15.4%</span>
+              </div>
+              <div class="sbar-row">
+                <span class="sbar-label" data-lang="en">Half-truck</span>
+                <span class="sbar-label" data-lang="zh">半车</span>
+                <div class="sbar-track"><div class="sbar-fill" style="width:88.5%"></div></div>
+                <span class="sbar-val">17.7%</span>
+              </div>
+              <div class="sbar-axis" aria-hidden="true"><span>0%</span><span>10%</span><span>20%</span></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 05: TARIFFDESK -->
+        <article id="tariffdesk" class="proj-card">
+          <div>
+            <div class="proj-head">
+              <span class="proj-badge badge-active" data-lang="en">Project 05 · Shopify app</span>
+              <span class="proj-badge badge-active" data-lang="zh">项目 05 · Shopify 应用</span>
+              <span class="proj-badge badge-wip" data-lang="en">In Testing</span>
+              <span class="proj-badge badge-wip" data-lang="zh">测试中</span>
+            </div>
+            <h3 class="proj-title" data-lang="en">TariffDesk — HS/HTS Classification &amp; Landed-Cost Engine</h3>
+            <h3 class="proj-title" data-lang="zh">TariffDesk — 海关编码归类与到岸成本引擎</h3>
+            <div class="proj-period" data-lang="en">Independent project · built with AI coding agents</div>
+            <div class="proj-period" data-lang="zh">独立项目 · 使用 AI Coding Agents 构建</div>
+
+            <p class="proj-desc" data-lang="en">
+              Assigns <strong>HS/HTS customs codes</strong> to a Shopify merchant's catalog, cites the legal basis (GRI &amp; Chapter Notes) and estimates <strong>Section 301 tariffs and landed cost</strong>. Every classification passes a three-tier confidence protocol instead of a blind LLM guess:
+            </p>
+            <p class="proj-desc" data-lang="zh">
+              为 Shopify 卖家的商品分配 <strong>HS/HTS 海关编码</strong>，引用归类总规则（GRI）与章注法律依据，并测算 <strong>301 关税与到岸成本</strong>。每条归类都经过三档置信度协议，而不是让大模型盲猜：
+            </p>
+
+            <div class="tier-grid">
+              <div class="tier-item tier-auto">
+                <b data-lang="en">1. Auto-Apply</b>
+                <b data-lang="zh">1. 自动应用</b>
+                <span data-lang="en">Unambiguous material &amp; GRI match.</span>
+                <span data-lang="zh">材质与 GRI 依据明确匹配。</span>
+              </div>
+              <div class="tier-item tier-review">
+                <b data-lang="en">2. Human Review</b>
+                <b data-lang="zh">2. 人工复核</b>
+                <span data-lang="en">Composite goods; shows the duty spread.</span>
+                <span data-lang="zh">复合商品；展示税率差额。</span>
+              </div>
+              <div class="tier-item tier-refuse">
+                <b data-lang="en">3. Refuse to Guess</b>
+                <b data-lang="zh">3. 拒绝盲猜</b>
+                <span data-lang="en">Missing evidence; halts, no code invented.</span>
+                <span data-lang="zh">证据缺失；直接拦截，不编造税号。</span>
+              </div>
+            </div>
+
+            <div class="tariff-demo-box">
+              <div class="tariff-demo-hint">
+                <span data-lang="en">INTERACTIVE PREVIEW — click a tier to inspect sample engine output:</span>
+                <span data-lang="zh">交互预览 —— 点击档位查看引擎输出样例：</span>
+              </div>
+              <div class="tariff-demo-controls">
+                <button type="button" class="mini-btn active" data-tariff-sample="auto">
+                  <span data-lang="en">Tier 1: Auto-Apply</span>
+                  <span data-lang="zh">第一档：自动应用</span>
+                </button>
+                <button type="button" class="mini-btn" data-tariff-sample="review">
+                  <span data-lang="en">Tier 2: Human Review</span>
+                  <span data-lang="zh">第二档：人工复核</span>
+                </button>
+                <button type="button" class="mini-btn" data-tariff-sample="refuse">
+                  <span data-lang="en">Tier 3: Refuse to Guess</span>
+                  <span data-lang="zh">第三档：拒绝盲猜</span>
+                </button>
+              </div>
+              <div id="tariff-demo-output" class="tariff-output"></div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Quantitative Competitions (submitted entries only; no rankings) -->
+      <div class="comp-line">
+        <strong data-lang="en">Quantitative Competitions</strong>
+        <strong data-lang="zh">量化竞赛（已提交）</strong>
+        <span><b>CrunchDAO</b> (DataCrunch EMN #2, ADIA Structural Break, Synth)</span>
+        <span><b>Connectome-WNN</b> (<span data-lang="en">LSTM ensemble</span><span data-lang="zh">LSTM 集成</span>)</span>
+        <span><b>Numerai</b> (Classic, Signals, Crypto)</span>
+      </div>
+    </section>
+
   </main>
 
   <footer class="footer">
-    <div style="max-width:860px;margin:0 auto" data-lang="en">
-      <strong>Jiarong Li — Independent Builder Portfolio &amp; <code>strategy-vault</code> Engineering Showcase</strong><br />
-      <span>All research artifacts and backtest metrics on this page are desensitized engineering records for academic and portfolio demonstration only. Nothing on this site constitutes financial or investment advice.</span>
+    <div class="footer-inner" data-lang="en">
+      <strong>Jiarong Li — Multi-Agent AI Governance &amp; Quantitative Research Portfolio</strong><br />
+      <span>All research artifacts and backtest metrics on this page are desensitized engineering records shown for academic and portfolio purposes only. Backtests and in-sample statistics are not evidence of future returns. Nothing on this site constitutes financial or investment advice.</span>
     </div>
-    <div style="max-width:860px;margin:0 auto" data-lang="zh">
-      <strong>李佳嵘 (Jiarong Li) — 独立开发者作品集与 <code>strategy-vault</code> 工程展示</strong><br />
-      <span>本页面展示的所有研究产物与回测指标均为脱敏后的工程实验记录，仅用于个人作品集与工程方法展示。以上仅供参考，不构成投资建议，我也不是财务顾问。</span>
+    <div class="footer-inner" data-lang="zh">
+      <strong>李佳嵘 (Jiarong Li) — 多智能体 AI 治理与量化研究作品集</strong><br />
+      <span>本页面所有研究产物与回测指标均为脱敏后的工程记录，仅用于学术与作品集展示。回测与样本内统计不代表未来收益。以上仅供参考，不构成投资建议，我也不是财务顾问。</span>
     </div>
   </footer>
 
