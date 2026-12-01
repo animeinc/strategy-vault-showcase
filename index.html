@@ -122,8 +122,8 @@
           </a>
           <a class="kpi-tile" href="#shein" role="listitem">
             <div class="kpi-tile-val">681,664</div>
-            <div class="kpi-tile-label" data-lang="en">monthly trips optimized (all 9 tiers passed official validator, up to 17.7% savings)</div>
-            <div class="kpi-tile-label" data-lang="zh">月度车次完成优化（9 档分配全部通过官方校验器，最高节降 17.7%）</div>
+            <div class="kpi-tile-label" data-lang="en">monthly trips optimized (all 9 tiers passed official validator; scenario estimates up to 17.7% savings)</div>
+            <div class="kpi-tile-label" data-lang="zh">月度车次完成优化（9 档分配全部通过官方校验器；情景测算最高节省 17.7%）</div>
             <div class="kpi-tile-src" data-lang="en">Project 04 · SHEIN F2</div>
             <div class="kpi-tile-src" data-lang="zh">项目 04 · SHEIN F2</div>
           </a>
@@ -227,12 +227,12 @@
             <h3 data-lang="en">Leveraged ETF timing study</h3>
             <h3 data-lang="zh">杠杆 ETF 择时研究</h3>
             <ul class="proj-list" data-lang="en">
-              <li><strong>Data discipline:</strong> 1997–2011 development window; 2012 onwards sealed as a single out-of-sample lock.</li>
+              <li><strong>Data discipline:</strong> 1997–2011 development window; 2012 onwards is a pre-defined out-of-sample hold-out used for multiple controlled tests. Every reuse is logged and raises the bar for the next test (six formal tests so far; the next needs bootstrap p ≥ 0.957).</li>
               <li><strong>Breadth:</strong> about <strong>140 rules</strong> and <strong>1,296 parameter sets</strong> across <strong>20+ strategy families</strong>.</li>
               <li><strong>Overfitting control:</strong> PBO and bootstrap tests; candidates that miss the hold-out bar are vetoed outright, e.g. <strong>17.1% vs 21.3% baseline, p = 0.0005</strong>.</li>
             </ul>
             <ul class="proj-list" data-lang="zh">
-              <li><strong>数据纪律：</strong> 1997–2011 为开发窗，2012 年起作为一次性样本外锁定段。</li>
+              <li><strong>数据纪律：</strong> 1997–2011 为开发窗；2012 年起为预先划定、用于多次受控检验的样本外留出期。每次使用都记录在案并抬高下一次的门槛（已正式检验 6 次，下一次须 bootstrap p ≥ 0.957）。</li>
               <li><strong>覆盖面：</strong> 检验约 <strong>140 条规则</strong>、<strong>1,296 组参数</strong>，覆盖 <strong>20+ 个策略家族</strong>。</li>
               <li><strong>防过拟合：</strong> 使用 PBO 与 bootstrap；留出期不达标的候选一律否决，例如 <strong>17.1% vs 基线 21.3%，p = 0.0005</strong>。</li>
             </ul>
@@ -1308,12 +1308,13 @@ $ python3 -B 03-research/QLD/2026-11-07-qld-ndx-vardrain-arb-dev/check.py
             <h3 class="proj-title" data-lang="zh">SHEIN AI 创新挑战赛 F2：合单装载优化</h3>
             <div class="proj-period">2026</div>
             <p class="proj-desc" data-lang="en">
-              <strong>681,664 monthly trips</strong>. Savings under three scenarios are shown below; an 8-page technical report and a reproducible codebase; <strong>all 9 allocation tiers passed the official validator</strong>.
+              <strong>681,664 monthly trips</strong>. Deliverables: an 8-page technical report and a reproducible codebase, and <strong>all 9 allocation tiers passed the official validator</strong>. The chart below shows scenario estimates computed on the competition data, not realized operating savings.
             </p>
             <p class="proj-desc" data-lang="zh">
-              <strong>681,664 个月度车次</strong>。三档方案节降见下图；交付 8 页技术报告与可复现代码库；<strong>9 档分配全部通过官方校验器</strong>。
+              <strong>681,664 个月度车次</strong>。交付 8 页技术报告与可复现代码库，<strong>9 档分配全部通过官方校验器</strong>。下图为在赛题数据上的情景测算，并非已实现的运营降本。
             </p>
-            <div class="sbar-chart" role="img" aria-label="Savings: departure time-window 6.23%, mixed-load 10.9 to 15.4%, half-truck 17.7%">
+            <div class="sbar-title"><span data-lang="en">Scenario estimates · savings vs baseline on competition data</span><span data-lang="zh">情景测算 · 赛题数据上相对基线的节省</span></div>
+            <div class="sbar-chart" role="img" aria-label="Scenario estimates on competition data: departure time-window 6.23%, mixed-load 10.9 to 15.4%, half-truck up to 17.7%">
               <div class="sbar-row">
                 <span class="sbar-label" data-lang="en">Departure time-window</span>
                 <span class="sbar-label" data-lang="zh">发车时间窗</span>

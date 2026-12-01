@@ -15,7 +15,7 @@
 | Task cards / independent verifications / GCE 24/7 batches | **~1,000 / 846 / 255** | 01 |
 | ACTIVE alphas on WorldQuant BRAIN | **66** (in-sample median Sharpe 1.94, max 3.06) | 03 |
 | LLM memory-leakage probing accuracy under anonymization + synthetic control | **78% → 15%** | 02 |
-| Monthly trips optimized | **681,664** (all 9 tiers passed official validator, up to 17.7% savings) | 04 |
+| Monthly trips optimized | **681,664** (all 9 tiers passed official validator; scenario estimates up to 17.7% savings) | 04 |
 
 ---
 
@@ -25,7 +25,7 @@
 
 - **Multi-model governance:** GPT, Gemini and Claude form a leader–worker–independent-verifier pipeline; the author of a result and the verifier who accepts it are strictly separate. Rule changes require a backup, positive and negative tests, an observation window and a keep-or-roll-back decision. A one-click pre-check blocked a configuration conflict on its first day in service.
 - **Scale:** about 1,000 task cards and 846 independent re-computation verifications. Migrated to Google Compute Engine (GCE) running 24/7: 255 research batches to date, with an automated daily email signal.
-- **Leveraged ETF timing study:** 1997–2011 development window; 2012 onwards sealed as a single out-of-sample lock. About 140 rules and 1,296 parameter sets across 20+ strategy families. PBO and bootstrap are used to control overfitting; candidates that miss the hold-out bar are vetoed (e.g. 17.1% vs 21.3% baseline, p = 0.0005).
+- **Leveraged ETF timing study:** 1997–2011 development window; 2012 onwards is a pre-defined out-of-sample hold-out used for multiple controlled tests, with every reuse logged (six formal tests so far; the next needs bootstrap p ≥ 0.957). About 140 rules and 1,296 parameter sets across 20+ strategy families. PBO and bootstrap are used to control overfitting; candidates that miss the hold-out bar are vetoed (e.g. 17.1% vs 21.3% baseline, p = 0.0005).
 - **Shadow strategy r024 (backtest):** annualized return 25.5%, maximum drawdown −35.2%, Calmar 0.725 (baseline 21.8% / −43.4% / 0.503). Tracked daily as a shadow only; live trading is frozen by rule until April 2027.
 
 ### 02 · Empirical Study on LLM Backtesting Memory Leakage *(2026)*
@@ -42,7 +42,7 @@
 
 ### 04 · SHEIN AI Innovation Challenge F2: Load Consolidation Optimization *(Solo Entry, Submitted, 2026)*
 
-- 681,664 monthly trips. Savings by scenario: departure time-window 6.23% (~RMB 1.91M), mixed-load 10.9–15.4%, half-truck 17.7%.
+- 681,664 monthly trips. Scenario estimates on the competition data (not realized operating savings): departure time-window 6.23% (~RMB 1.91M), mixed-load 10.9–15.4%, half-truck up to 17.7%.
 - 8-page technical report + reproducible codebase; all 9 allocation tiers passed the official validator.
 
 ### 05 · TariffDesk *(Shopify App, In Testing)*
