@@ -31,8 +31,8 @@
 ### 02 · Empirical Study on LLM Backtesting Memory Leakage *(2026)*
 
 - 782-step weekly replay across 1997–2011.
-- Year-identification probing accuracy: **78%** unanonymized (recognizes the 2000 dot-com crash) vs **15%** with strong anonymization + synthetic market control (≈ random chance).
-- Once memory is removed there is no excess return: −0.40% vs an equal-exposure static portfolio; real-minus-synthetic spread −0.01% (90% CI [−2.3%, +2.1%]). A reproducible counter-example to naive LLM stock-picking backtests.
+- Year-identification probing accuracy: **78%** unanonymized (v1 lines, exact-year hits 29/37; recognized the 2000 dot-com crash) vs **15%** under the strong anonymization + synthetic-market control design (v2 real-market line, ±1-year hits 9/60; scoring and probe sets differ from v1).
+- Under the anonymization and synthetic-market controls, the observed return was 0.40 percentage points below the equal-exposure static benchmark (90% CI [−1.8, +1.1]). The real-minus-synthetic difference was −0.01 percentage points (90% CI [−2.3, +2.1]), leaving substantial uncertainty about the size and direction of that difference. The study shows that naive LLM stock-picking backtests on well-known history can be contaminated by recall.
 
 ### 03 · WorldQuant BRAIN Quantitative Alpha Research *(Nov 2026)*
 

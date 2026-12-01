@@ -1125,10 +1125,10 @@ $ python3 -B 03-research/QLD/2026-11-07-qld-ndx-vardrain-arb-dev/check.py
           <span data-lang="zh">LLM 回测记忆泄漏实证研究</span>
         </h2>
         <p class="sec-desc" data-lang="en">
-          If a language model has read about 2000–2011 during training, its “backtest” over those years may simply be recall. I ran a <strong>782-step weekly replay across 1997–2011</strong> to measure how much of the apparent skill is memory, and what remains once memory is removed.
+          If a language model has read about 2000–2011 during training, its “backtest” over those years may simply be recall. I ran a <strong>782-step weekly replay across 1997–2011</strong> to measure how much of the apparent skill could come from memory, and whether any return difference survives anonymization and a synthetic-market control.
         </p>
         <p class="sec-desc" data-lang="zh">
-          如果语言模型在训练中读过 2000–2011 年的历史，它在这些年份上的“回测”很可能只是回忆。我在 <strong>1997–2011 年做了 782 步周频回放</strong>，测量表面能力中有多少来自记忆，以及剔除记忆后还剩多少。
+          如果语言模型在训练中读过 2000–2011 年的历史，它在这些年份上的“回测”很可能只是回忆。我在 <strong>1997–2011 年做了 782 步周频回放</strong>，测量表面能力中有多少可能来自记忆，以及在匿名化与合成市场对照下是否还存在收益差异。
         </p>
       </div>
 
@@ -1148,18 +1148,18 @@ $ python3 -B 03-research/QLD/2026-11-07-qld-ndx-vardrain-arb-dev/check.py
               </div>
               <div class="hbar-track"><div class="hbar-fill hbar-warn" style="width:78%"></div></div>
               <div class="hbar-val">78%</div>
-              <div class="hbar-note" data-lang="en">recognizes the 2000 dot-com crash</div>
-              <div class="hbar-note" data-lang="zh">能识破 2000 年互联网泡沫破裂</div>
+              <div class="hbar-note" data-lang="en">v1 lines, exact-year hits 29/37; recognized the 2000 dot-com crash</div>
+              <div class="hbar-note" data-lang="zh">v1 各线，年份完全命中 29/37；能识破 2000 年互联网泡沫破裂</div>
             </div>
             <div class="hbar-row">
               <div class="hbar-label">
-                <span data-lang="en">Strong anonymization + synthetic market control</span>
-                <span data-lang="zh">强匿名化 + 合成市场对照</span>
+                <span data-lang="en">Strong anonymization + synthetic-market control design</span>
+                <span data-lang="zh">强匿名化 + 合成市场对照设计</span>
               </div>
               <div class="hbar-track"><div class="hbar-fill hbar-ok" style="width:15%"></div></div>
               <div class="hbar-val">15%</div>
-              <div class="hbar-note" data-lang="en">≈ random chance</div>
-              <div class="hbar-note" data-lang="zh">≈ 随机水平</div>
+              <div class="hbar-note" data-lang="en">v2 real-market line, ±1-year hits 9/60 (scoring and probe sets differ from v1)</div>
+              <div class="hbar-note" data-lang="zh">v2 真实市场线，±1 年命中 9/60（评分口径与探针集合均不同于 v1）</div>
             </div>
             <div class="hbar-axis" aria-hidden="true"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
           </div>
@@ -1167,51 +1167,52 @@ $ python3 -B 03-research/QLD/2026-11-07-qld-ndx-vardrain-arb-dev/check.py
 
         <div class="chart-card">
           <div class="chart-head">
-            <h3 data-lang="en">Step 2 · What is left once memory is removed?</h3>
-            <h3 data-lang="zh">第 2 步 · 剔除记忆后还剩什么？</h3>
-            <span class="chart-sub" data-lang="en">Excess return, percentage points</span>
-            <span class="chart-sub" data-lang="zh">超额收益（百分点）</span>
+            <h3 data-lang="en">Step 2 · Returns under the controls</h3>
+            <h3 data-lang="zh">第 2 步 · 对照条件下的收益比较</h3>
+            <span class="chart-sub" data-lang="en">Annualized relative return, percentage points · 90% CI, 52-week block bootstrap</span>
+            <span class="chart-sub" data-lang="zh">年化相对收益（百分点）· 90% 置信区间，52 周块自助法</span>
           </div>
-          <svg class="ci-plot" viewBox="0 0 560 170" role="img" aria-label="Real minus synthetic spread -0.01% with 90% confidence interval -2.3% to +2.1%; versus equal-exposure static portfolio -0.40%">
+          <svg class="ci-plot" viewBox="0 0 560 170" role="img" aria-label="Versus equal-exposure static benchmark -0.40 percentage points, 90% CI -1.8 to +1.1; real minus synthetic -0.01 percentage points, 90% CI -2.3 to +2.1">
             <line class="ci-zero" x1="290" y1="14" x2="290" y2="132" />
-            <text class="ci-text" x="60" y="34" data-lang="en">Real − synthetic spread</text>
-            <text class="ci-text" x="60" y="34" data-lang="zh">真实 − 合成市场 收益差</text>
-            <line class="ci-whisker" x1="113.7" y1="52" x2="451" y2="52" />
-            <line class="ci-whisker" x1="113.7" y1="44" x2="113.7" y2="60" />
-            <line class="ci-whisker" x1="451" y1="44" x2="451" y2="60" />
-            <circle class="ci-dot" cx="289.2" cy="52" r="6" />
-            <text class="ci-val" x="462" y="57">−0.01%</text>
-            <text class="ci-small" x="113.7" y="76" text-anchor="middle">−2.3%</text>
-            <text class="ci-small" x="451" y="76" text-anchor="middle">+2.1%</text>
-            <text class="ci-small" x="282" y="76" text-anchor="end" data-lang="en">90% CI</text>
-            <text class="ci-small" x="282" y="76" text-anchor="end" data-lang="zh">90% 置信区间</text>
+            <text class="ci-text" x="60" y="34" data-lang="en">vs equal-exposure static benchmark</text>
+            <text class="ci-text" x="60" y="34" data-lang="zh">相对同敞口静态基准</text>
+            <line class="ci-whisker" x1="152.3" y1="52" x2="378" y2="52" />
+            <line class="ci-whisker" x1="152.3" y1="44" x2="152.3" y2="60" />
+            <line class="ci-whisker" x1="378" y1="44" x2="378" y2="60" />
+            <circle class="ci-dot ci-dot-alt" cx="259.3" cy="52" r="6" />
+            <text class="ci-val" x="388" y="57">−0.40 pp</text>
+            <text class="ci-small" x="152.3" y="76" text-anchor="middle">−1.8</text>
+            <text class="ci-small" x="378" y="76" text-anchor="middle">+1.1</text>
 
-            <text class="ci-text" x="60" y="100" data-lang="en">vs equal-exposure static portfolio</text>
-            <text class="ci-text" x="60" y="100" data-lang="zh">相对同敞口静态组合</text>
-            <circle class="ci-dot ci-dot-alt" cx="259.3" cy="116" r="6" />
-            <text class="ci-val" x="300" y="121">−0.40%</text>
+            <text class="ci-text" x="60" y="98" data-lang="en">Real − synthetic difference</text>
+            <text class="ci-text" x="60" y="98" data-lang="zh">真实市场 − 合成市场</text>
+            <line class="ci-whisker" x1="113.7" y1="114" x2="451" y2="114" />
+            <line class="ci-whisker" x1="113.7" y1="106" x2="113.7" y2="122" />
+            <line class="ci-whisker" x1="451" y1="106" x2="451" y2="122" />
+            <circle class="ci-dot" cx="289.2" cy="114" r="6" />
+            <text class="ci-val" x="460" y="119">−0.01 pp</text>
 
             <line class="ci-axis" x1="60" y1="140" x2="520" y2="140" />
             <g class="ci-small" text-anchor="middle">
-              <text x="60" y="158">−3%</text>
-              <text x="136.7" y="158">−2%</text>
-              <text x="213.3" y="158">−1%</text>
+              <text x="60" y="158">−3</text>
+              <text x="136.7" y="158">−2</text>
+              <text x="213.3" y="158">−1</text>
               <text x="290" y="158">0</text>
-              <text x="366.7" y="158">+1%</text>
-              <text x="443.3" y="158">+2%</text>
-              <text x="520" y="158">+3%</text>
+              <text x="366.7" y="158">+1</text>
+              <text x="443.3" y="158">+2</text>
+              <text x="520" y="158">+3</text>
             </g>
           </svg>
-          <p class="chart-foot" data-lang="en">Zero sits inside the interval: after memory is removed there is no detectable excess return.</p>
-          <p class="chart-foot" data-lang="zh">0 落在区间之内：剔除记忆后检测不到超额收益。</p>
+          <p class="chart-foot" data-lang="en">Both intervals include zero. Neither comparison is statistically significant, so the size and direction of the differences remain uncertain.</p>
+          <p class="chart-foot" data-lang="zh">两个区间都包含 0，两项比较均不显著，差异的大小与方向仍不确定。</p>
         </div>
       </div>
 
       <div class="callout">
         <strong data-lang="en">Conclusion</strong>
         <strong data-lang="zh">结论</strong>
-        <span data-lang="en">Without memory there is no excess return: −0.40% versus an equal-exposure static portfolio, and a real-minus-synthetic spread of −0.01% (90% CI [−2.3%, +2.1%]). This is a reproducible counter-example to naive LLM stock-picking backtests: a strong backtest on well-known history can be produced by recall alone.</span>
-        <span data-lang="zh">剔除记忆后无超额收益：相对同敞口静态组合 −0.40%；真实减合成市场收益差 −0.01%（90% CI [−2.3%, +2.1%]）。这构成对“naive LLM 选股回测”的可复现反证：在广为人知的历史区间上，仅靠记忆就足以造出好看的回测。</span>
+        <span data-lang="en">Under the anonymization and synthetic-market controls, the observed return was 0.40 percentage points below the equal-exposure static benchmark. The real-minus-synthetic difference was −0.01 percentage points (90% CI [−2.3, +2.1]), leaving substantial uncertainty about the size and direction of that difference. What the study does show is that unanonymized prompts let the model identify the year 78% of the time, so naive LLM stock-picking backtests on well-known history can be contaminated by recall.</span>
+        <span data-lang="zh">在匿名化与合成市场对照下，观察到的收益比同敞口静态基准低 0.40 个百分点；真实市场减合成市场的差为 −0.01 个百分点（90% CI [−2.3, +2.1]），这一差异的大小和方向都存在很大不确定性。研究能说明的是：未匿名化时模型有 78% 的概率认出年份，因此在广为人知的历史区间上，naive LLM 选股回测可能被记忆污染。</span>
       </div>
     </section>
 
