@@ -14,7 +14,7 @@
 |---|---|---|
 | Task cards / independent verifications / GCE 24/7 batches | **~1,000 / 846 / 255** | 01 |
 | ACTIVE alphas on WorldQuant BRAIN | **66** (in-sample median Sharpe 1.94, max 3.06) | 03 |
-| LLM memory-leakage probing accuracy under anonymization + synthetic control | **78% → 15%** | 02 |
+| Unanonymized LLM probes that named the exact year (memory-leakage study) | **29/37** | 02 |
 | Monthly trips optimized | **681,664** (all 9 tiers passed official validator; scenario estimates up to 17.7% savings) | 04 |
 
 ---
